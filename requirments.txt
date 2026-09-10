@@ -1,0 +1,17 @@
+torch
+torchvision
+timm
+torchmetrics
+pytorch-grad-cam
+opencv-python
+pillow
+matplotlib
+seaborn
+pandas
+numpy
+scikit-learn
+streamlit
+onnx
+onnxruntime
+wikipedia-api
+tqdm
